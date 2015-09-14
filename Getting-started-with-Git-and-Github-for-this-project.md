@@ -26,7 +26,7 @@ EGit will now be installed.
   3. Choose "Clone URI" and click "Next"
   4. in the URI field, paste the following:
   
-      https://github.com/bigblind/Project-2-1.git
+        https://github.com/bigblind/Project-2-1.git
   
   5. Fill in your username and password for Github, and check "Store in Secure Store", and click "Next".
   6. In the Branch Selection screen, just click "Next" again. (You'll only want to clone the master branch.)
