@@ -1,1 +1,1 @@
-Before making changes, create a new branch. To do so, click the "Checkout Branch" icon ![Checkout Branch](https://photos-2.dropbox.com/t/2/AACAdO0Gl2WBejkPd8sySm5tJ016ybkFug4vouY6pmCNmg/12/12041395/png/32x32/1/_/1/2/Screenshot%202015-09-14%2015.12.45.png/EJeU-ggY6SUgAigC/bn53xdCqEQw5RCsnvnvskeKRJk0Dv4WCyCncluFSNPk?size=1280x960&size_mode=2)
+Before making changes, create a new branch. To do so, click the "Checkout Branch" icon ![Checkout Branch](http://s30.postimg.org/czcroqtz1/Screenshot_2015_09_14_15_12_45.png)
